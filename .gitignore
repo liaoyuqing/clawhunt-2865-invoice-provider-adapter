@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+dist/
+build/
+*.egg-info/
+.venv/
+.idea/
+.vscode/
+# data/out is committed on purpose: it holds the demo PDF/OFD used as evidence

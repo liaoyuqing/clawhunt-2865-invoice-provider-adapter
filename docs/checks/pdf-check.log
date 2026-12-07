@@ -1,0 +1,8 @@
+﻿invoice_no: MOCK20261207000001
+pdf bytes: 1315 ofd bytes: 1854
+ofd zip integrity: ok
+ofd entries: Doc_0/Document.xml, Doc_0/Pages/Page_0/Content.xml, Doc_0/Res/Font_0.xml, Doc_0/Tags/CustomTags.xml, OFD.xml
+pdf pages: 1
+pdf text chars: 1500
+pdf contains invoice no: True
+pdf first line: ELECTRONIC INVOICE (MOCK)
